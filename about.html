@@ -3,181 +3,153 @@
 
 <head>
     <meta charset="utf-8">
-    <title>Rowan Barker-Clarke</title>
+    <title>Research Interests - Rowan Barker-Clarke</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="index, follow">
-    <meta name="description" content="Rowan Barker-Clarke: postdoctoral fellow at Cleveland Clinic Lerner Institute working on cancer informatics, digital medicine and wearable biomarkers of cancer evolution.">
+    <meta name="description" content="Rowan Barker-Clarke: Project Scientist at Cedars-Sinai working on cancer informatics, digital medicine and wearable biomarkers of cancer evolution.">
     <meta name="author" content="Rowan Barker-Clarke">
-    <meta property="og:title" content="Rowan Barker-Clarke">
+    <meta property="og:title" content="Research Interests - Rowan Barker-Clarke">
     <meta property="og:description" content="Cancer informatics, digital medicine and wearable biomarkers.">
     <meta property="og:image" content="rowan1.png">
-    <link rel="stylesheet" href="static/css/pure-min.css">
-    <link rel="stylesheet" href="static/css/grids-responsive-min.css">
     <link rel="stylesheet" href="static/css/styles.css">
 </head>
 
 <body>
-    <div class="container">
-        <div class="pure-g custom-wrapper header" id="menu">
-            <div class="pure-u-1 pure-u-md-1-3">
-                <div class="pure-menu">
-                    <a class="pure-menu-heading custom-brand" href="./index.html">Rowan<span>Barker-Clarke</span></a>
-                    <a href="#" class="custom-toggle" id="toggle"><s class="bar"></s><s class="bar"></s></a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="./index.html">Rowan<span>Barker-Clarke</span></a>
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+            <ul class="site-nav" id="site-nav">
+                <li><a href="./index.html">Home</a></li>
+                <li><a class="active" href="./about.html">Research Interests</a></li>
+                <li><a href="./papers.html">Papers</a></li>
+                <li><a href="./trials.html">Key Trials</a></li>
+                <li><a href="./teaching.html">Teaching</a></li>
+                <li><a href="./AcademicCV_RBC.pdf" target="_blank" rel="noopener noreferrer">CV</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <header class="page-header">
+                <h1>Research Interests</h1>
+                <p>My primary research interests are digital health, evolutionary models, and cancer informatics for improving interventions. My work spans various dimensions of cancer research, including tumor imaging, survival prediction, and eco-evolutionary models.</p>
+            </header>
+
+            <section class="section-block">
+                <div class="card-grid">
+                    <article class="card">
+                        <span class="card-meta">Digital Health</span>
+                        <h2>Sensor Data as a Measure of Cancer Evolution</h2>
+                        <p>Whilst mutational processes underly evolution and selection in cancer these can be difficult to measure and observe. During disease progression, patients experience phenotypic and symptomatic changes. Using digital health measures of activity, sleep, neurological, and physical function may allow us to understand disease progression and patient experience from a new perspective. Charting symptom and functional evolution with cheap wearable devices could complement expensive intermittent imaging. Ideally, we can leverage continuous monitoring to improve care, intervention timing, and cancer control.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card-meta">Feature Engineering</span>
+                        <h2>Feature Engineering for Digital Twins</h2>
+                        <p>Sensor-derived datasets comprise high-frequency time series. Feature engineering allows us to derive different summary statistics from raw or processed data. Topological data analysis (TDA) provides suites of new tools that can be leveraged to extract features and is highly effective across multiple types of clinical data including within cancer informatics. Using TDA-derived features as inputs for data-driven patient models may allow us to identify new emergent patterns in clinical images, evolutionary trajectories, and patient motion data.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card-meta">Mathematical Biology</span>
+                        <h2>Modeling and Game Theory</h2>
+                        <p>Human diseases are typically bolstered by ecology and interactions. This adds combinatorial complexity to a system's dynamics. I am interested in how these effects play a role in some of our cancer models and how the composition of a patient's cancer can affect symptoms, treatment efficacy and disease severity.</p>
+                    </article>
                 </div>
-            </div>
-            <div class="pure-u-1 pure-u-md-2-3">
-                <div class="pure-menu pure-menu-horizontal custom-can-transform">
-                    <ul class="pure-menu-list">
-                        <li class="pure-menu-item"><a class="pure-menu-link" href="./about.html">Research Interests</a></li>
-                        <li class="pure-menu-item"><a class="pure-menu-link" href="https://scholar.google.com/citations?user=NbVKq6UAAAAJ&hl=en">Papers</a></li>
-                        <li class="pure-menu-item"><a class="pure-menu-link" href="./teaching.html">Teaching</a></li>
-                        <li class="pure-menu-item"><a class="pure-menu-link" href="./AcademicCV_RBC.pdf" target="_blank" rel="noopener noreferrer">CV</a></li>
+            </section>
+
+            <section class="section-block">
+                <div class="split-card">
+                    <img src="overview.png" alt="Overview of topological data analysis applications in biological systems">
+                    <div>
+                        <span class="card-meta">Long-Term Vision</span>
+                        <h2 class="section-title">Topology in Biological Systems</h2>
+                        <p>My long-term research interests lie in the development of applications of topology to biological systems—bridging continuous patient monitoring, clinical imaging, and eco-evolutionary theory.</p>
+                        <div class="action-links">
+                            <a class="btn btn-primary" href="./papers.html">View Full Bibliography</a>
+                            <a class="btn" href="https://scholar.google.com/citations?user=NbVKq6UAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section-block">
+                <h2 class="section-title">Key Papers</h2>
+                <ol class="pub-list">
+                    <li class="pub-item">
+                        <span class="pub-year">2023</span>
+                        <span class="pub-title">Graph 'texture' features as novel metrics that can summarize complex biological graphs</span>
+                        <p class="pub-authors">Barker-Clarke, R and Weaver, DT and Scott, JG</p>
+                        <p class="pub-venue">Physics in Medicine &amp; Biology, 68(17), 174001 · IOP Publishing</p>
+                    </li>
+                    <li class="pub-item">
+                        <span class="pub-year">2023</span>
+                        <span class="pub-title">Clinical Nomogram Using Novel Computed Tomography--Based Radiomics Predicts Survival in Patients With Non--Small-Cell Lung Cancer Treated With Stereotactic Body Radiation Therapy</span>
+                        <p class="pub-authors">Somasundaram, Eashwar and Wadhwa, Raoul R and Litzler, Adam and Barker-Clarke, Rowan and Qi, Peng and Videtic, Gregory and Stephans, Kevin and Pennell, Nathan A and Raymond, Daniel and Yang, Kailin and others</p>
+                        <p class="pub-venue">JCO Clinical Cancer Informatics, 7, e2200173 · Wolters Kluwer Health</p>
+                    </li>
+                    <li class="pub-item">
+                        <span class="pub-year">2023</span>
+                        <span class="pub-title">Masking, maintenance and mimicry: the interplay of cell-intrinsic and cell-extrinsic effects in evolutionary games</span>
+                        <p class="pub-authors">Barker-Clarke, Rowan J and Gray, Jason and Tadele, Dagim and Hinczewski, Michael and Scott, Jacob G</p>
+                        <p class="pub-venue">bioRxiv, 2023-03 · Cold Spring Harbor Laboratory</p>
+                    </li>
+                    <li class="pub-item">
+                        <span class="pub-year">2022</span>
+                        <span class="pub-title">Fitness seascapes facilitate the prediction of therapy resistance under time-varying selection</span>
+                        <p class="pub-authors">King, Eshan S and Pelesko, Julia and Maltas, Jeff A and Barker-Clarke, Rowan J and Dolson, Emily and Scott, Jacob G</p>
+                        <p class="pub-venue">bioRxiv, 2022-06 · Cold Spring Harbor Laboratory</p>
+                    </li>
+                    <li class="pub-item">
+                        <span class="pub-year">2021</span>
+                        <span class="pub-title">Persistent homology of tumor CT scans is associated with survival in lung cancer</span>
+                        <p class="pub-authors">Somasundaram, Eashwar and Litzler, Adam and Wadhwa, Raoul and Barker-Clarke, Rowan and Scott, Jacob</p>
+                        <p class="pub-venue">Medical Physics, 48(11), 7043–7051</p>
+                    </li>
+                    <li class="pub-item">
+                        <span class="pub-year">2020</span>
+                        <span class="pub-title">Combining measures of immune infiltration shows additive effect on survival prediction in high-grade serous ovarian carcinoma</span>
+                        <p class="pub-authors">Montfort*, Anne and Barker-Clarke*, Rowan and Piskorz, Anna M and Supernat, Anna and Moore, Luiza and Al-Khalidi, Sarwah and Böhm, Steffen and Pharoah, Paul and McDermott, Jacqueline and Balkwill, Frances R and others</p>
+                        <p class="pub-venue">British Journal of Cancer, 122(12), 1803–1810 · Nature Publishing Group UK</p>
+                    </li>
+                </ol>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3 class="footer-heading">About Rowan</h3>
+                    <p>(he/him) Project Scientist at Cedars-Sinai working on cancer informatics, digital medicine, and evolutionary modeling.</p>
+                </div>
+                <div>
+                    <h3 class="footer-heading">Links</h3>
+                    <ul class="footer-list">
+                        <li><a href="https://github.com/rbarkerclarke" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                        <li><a href="https://scholar.google.com/citations?user=NbVKq6UAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a></li>
+                        <li><a href="https://theorydi.vision/" target="_blank" rel="noopener noreferrer">Theory Division</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-heading">Pages</h3>
+                    <ul class="footer-list">
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./papers.html">Papers</a></li>
+                        <li><a href="./trials.html">Key Trials</a></li>
+                        <li><a href="./teaching.html">Teaching</a></li>
+                        <li><a href="./AcademicCV_RBC.pdf" target="_blank" rel="noopener noreferrer">CV (PDF)</a></li>
                     </ul>
                 </div>
             </div>
-        </div>
-        <div class="container-inner">
-            <hr class="header-ruler">
-        </div>
-    </div>
-
-    <div class="container content">
-        <div class="container-inner">
-            <div class="pure-g">
-                <div class="pure-u-1">
-                    <h2>Research Interests</h2>
-                    <p>My primary research interests are digital health, evolutionary models, and cancer informatics for improving interventions. My work spans various dimensions of cancer research, including tumor imaging, survival prediction, and eco-evolutionary models.</p>
-                </div>
+            <div class="footer-bottom">
+                <span>Rowan Barker-Clarke</span>
+                <span>Built with a <a href="https://www.tebe.ch" target="_blank" rel="noopener noreferrer">tebe.ch</a> starter</span>
             </div>
         </div>
-    </div>
+    </footer>
 
-    <div class="container content">
-        <div class="container-inner">
-            <div class="pure-g l-boxes">
-                <div class="pure-u-1 pure-u-md-1-2">
-                    <div class="l-box">
-                        <h4>Sensor Data as a Measure of Cancer Evolution</h4>
-                        <p>Whilst mutational processes underly evolution and selection in cancer these can be difficult to measure and observe. During disease progression, patients experience phenotypic and symptomatic changes. Using 
-                        digital health measures of activity, sleep, neurological, and physical function may allow us to understand disease progression and patient experience from a new perspective.  Charting symptom and functional evolution 
-                        with cheap wearable devices could complement expensive intermittent imaging.  Ideally, we can leverage continuous monitoring to improve care, intervention timing, and cancer control.</p>
-                    </div>
-                </div>
-                <div class="pure-u-1 pure-u-md-1-2">
-                    <div class="l-box">
-                        <h4>Feature Engineering for Digital Twins</h4>
-                        <p>Sensor-derived datasets comprise high-frequency time series. Feature engineering allows us to derive different summary statistics from raw or processed data.
-                        Topological data analysis (TDA) provides suites of new tools that can be leveraged to extract features and is 
-                            highly effective across multiple types of clinical data including within cancer informatics. Using TDA-derived features as inputs for data-driven patient models 
-                            may allow us to identify new emergent patterns in clinical images, evolutionary trajectories, and patient motion data</p>
-                    </div>
-                </div>
-            </div>
-            <div class="pure-g">
-                <div class="pure-u-1">
-                    <h4>Modeling and Game theory</h4>
-                    <p>Human diseases are typically bolstered by ecology and interactions. This adds combinatorial complexity to a system's dynamics. I am interested in how these effects play a role in some of our cancer models 
-                    and how the composition of a patient's cancer can affect symptoms, treatment efficacy and disease severity.</p>
-                </div>
-            </div>
-        </div>
-    </div>
+    <script src="static/js/main.js"></script>
+</body>
 
-   
-
-    <div class="container content">
-        <div class="container-inner">
-
-         <img src="overview.png" alt="Topology is cool" width="320" height="300">
-        <h4>Key Papers</h4>
-        <ol>
-            <li>
-                <p>Montfort*, Anne and Barker-Clarke*, Rowan and Piskorz, Anna M and Supernat, Anna and Moore, Luiza and Al-Khalidi, Sarwah and B{\"o}hm, Steffen and Pharoah, Paul and McDermott, Jacqueline and Balkwill, Frances R and others,
-                    <cite>Combining measures of immune infiltration shows additive effect on survival prediction in high-grade serous ovarian carcinoma</cite>,
-                    <i>British Journal of Cancer</i>,
-                    <b>122</b>(12),
-                    pages 1803-1810,
-                    year 2020,
-                    publisher Nature Publishing Group UK
-                </p>
-            </li>
-            <li>
-                            <p>Somasundaram, Eashwar and Litzler, Adam and Wadhwa, Raoul and Barker-Clarke, Rowan and Scott, Jacob,
-                                <cite>Persistent homology of tumor CT scans is associated with survival in lung cancer</cite>,
-                                <i>Medical physics</i>,
-                                <b>48</b>(11),
-                                pages 7043-7051,
-                                year 2021
-                            </p>
-                        </li>
-                        <li>
-                            <p>King, Eshan S and Pelesko, Julia and Maltas, Jeff A and Barker-Clarke, Rowan J and Dolson, Emily and Scott, Jacob G,
-                                <cite>Fitness seascapes facilitate the prediction of therapy resistance under time-varying selection</cite>,
-                                <i>bioRxiv</i>,
-                                pages 2022-06,
-                                year 2022,
-                                publisher Cold Spring Harbor Laboratory
-                            </p>
-                        </li>
-                        <li>
-                            <p>Barker-Clarke, Rowan J and Gray, Jason and Tadele, Dagim and Hinczewski, Michael and Scott, Jacob G,
-                                <cite>Masking, maintenance and mimicry: the interplay of cell-intrinsic and cell-extrinsic effects in evolutionary games</cite>,
-                                <i>bioRxiv</i>,
-                                pages 2023-03,
-                                year 2023,
-                                publisher Cold Spring Harbor Laboratory
-                            </p>
-                        </li>
-                        <li>
-                            <p>Somasundaram, Eashwar and Wadhwa, Raoul R and Litzler, Adam and Barker-Clarke, Rowan and Qi, Peng and Videtic, Gregory and Stephans, Kevin and Pennell, Nathan A and Raymond, Daniel and Yang, Kailin and others,
-                                <cite>Clinical Nomogram Using Novel Computed Tomography--Based Radiomics Predicts Survival in Patients With Non--Small-Cell Lung Cancer Treated With Stereotactic Body Radiation Therapy</cite>,
-                                <i>JCO Clinical Cancer Informatics</i>,
-                                <b>7</b>,
-                                pages e2200173,
-                                year 2023,
-                                publisher Wolters Kluwer Health
-                            </p>
-                        </li>
-                        <li>
-                            <p>Barker-Clarke, R and Weaver, DT and Scott, JG,
-                                <cite>Graph 'texture' features as novel metrics that can summarize complex biological graphs</cite>,
-                                <i>Physics in Medicine & Biology</i>,
-                                <b>68</b>(17),
-                                pages 174001,
-                                year 2023,
-                                publisher IOP Publishing
-                            </p>
-                        </li>
-        </ol>
-        <p>My long-term research interests lie in the development of applications of topology to biological systems.</p>
-    </div>
-    </div>
-
-    <div class="footer">
-        <div class="container">
-            <div class="container-inner">
-                <div class="pure-g">
-                    <div class="pure-u-1 pure-u-md-3-5">
-                        <h3 class="footer-heading footer-heading-first">About Rowan</h3>
-                        <p class="footer-text">Rowan Barker-Clarke is a dedicated researcher in the field of computational biology and cancer informatics. With a strong background in data analysis and modeling, Rowan has made significant contributions to the understanding of cancer and its treatment. His work spans various dimensions of cancer research, including tumor imaging, survival prediction, and evolutionary modeling.</p>
-                    </div>
-                    <div class="pure-u-1 pure-u-sm-1-2 pure-u-md-1-5">
-                        <h3 class="footer-heading">Links</h3>
-                        <ul class="footer-list">
-                            <li><a class="footer-link" target="_blank" rel="noopener noreferrer" href="https://github.com/rbarkerclarke">Rowan's GitHub Repository</a></li>
-                        </ul>
-                    </div>
-                    <div class="pure-u-1 pure-u-sm-1-2 pure-u-md-1-5">
-                        <h3 class="footer-heading">Toolset</h3>
-                        <ul class="footer-list">
-                            <li><a class="footer-link" target="_blank" rel="noopener noreferrer" href="http://purecss.io">Pure.css</a></li>
-                            <li><a class="footer-link" target="_blank" rel="noopener noreferrer" href="https://www.w3.org/">HTML5</a></li>
-                        </ul>
-                    </div>
-                </div>
-                <hr class="footer-ruler">
-                <div class="pure-g">
-                    <div class="pure-u-1">
-                        A tiny <a class="footer-link" target="_blank" rel="noopener noreferrer" href="https://www.tebe.ch">tebe.ch</a> project
-                    </div>
-                </div
+</html>
